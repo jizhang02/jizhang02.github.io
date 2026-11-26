@@ -3,6 +3,7 @@ layout:     post
 title:      "Vocabulary in Computer Science Paper"
 subtitle:   "计算机科学专业英语论文词汇摘录"
 date:       2019-07-18 18:47:00
+last_updated: 2026-09-07
 author:     "Jing"
 header-img: "img/post-bg.jpg"
 tags:
