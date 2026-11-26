@@ -63,7 +63,7 @@ This blog has collected some information about some companies, institutes and un
 * [Institute of High Performance Computing (IHPC)](https://hzfu.github.io/), A*STAR, Singapore.
 * [Biomedical Data Representation and Learning Lab (HRLB Lab)](https://hrlblab.github.io/), Vanderbilt University, USA.
 * [Yong Liu Lab](https://github.com/YongLiuLab), Beijing University of Posts and Telecommunications, China.
-* [人类表型组研究院e](https://hupi.fudan.edu.cn/d3/cb/c53324a775115/page.htm), Fudan University, China.
+* [人类表型组研究院](https://hupi.fudan.edu.cn/d3/cb/c53324a775115/page.htm), Fudan University, China.
 * [增强现实智能医疗实验室](https://www.inavilab.com/teachers/xdq.html), Beijing Institute of Technology, China.
 * [Visual Intelligence Lab](https://vil-website-b.netlify.app/people/), Tianjin University, China.
 * [上海市多维度信息处理重点实验室](https://mip.ecnu.edu.cn/43/08/c2120a738056/page.htm), East China Normal University, China.
@@ -85,12 +85,31 @@ This blog has collected some information about some companies, institutes and un
 * [Explainable AI Research Group](http://qszhang.com/), Shanghai Jiao Tong University, China.
 * [信号与图像处理研究所](https://isip.bit.edu.cn/), Beijing Institute of Technology, China.
 * [State Key Laboratory of Cognitive Neuroscience and Learning](https://brain.bnu.edu.cn/English/Faculty/CurrentFaculty/Szz/d868795bf21341afbcfdddbc4d2b0063.htm), Beijing Normal University, China.
-* [夏勇教授团队](https://teacher.nwpu.edu.cn/yongxia.html), Northwestern Polytechnical University, China.
+* [夏勇团队](https://teacher.nwpu.edu.cn/yongxia.html), Northwestern Polytechnical University, China.
 * [WIMMICS](https://www-sop.inria.fr/members/Freddy.Lecue/), Inria, France.
 * [医学超声关键技术国家地方联合工程实验室](https://bme.szu.edu.cn/info/1316/1751.htm), Shenzhen University, China.
 * [Trusted and Efficient AI Lab (TEA Lab)](https://tea.ece.ubc.ca/), University of British Columbia, Canada.
 * [智能计算与智能系统重点实验室](https://cs.sjtu.edu.cn/cse/en/PeopleDetail.aspx?id=429), Shanghai Jiao Tong University, China.
-* [Xiaomeng Li Research Group](https://xmengli.github.io/), The Hong Kong University of Science and Technology, Hong Kong, China.
+* [Li Xiaomeng Research Group](https://xmengli.github.io/), The Hong Kong University of Science and Technology, Hong Kong, China.
+* [李昊阳团队](https://hy-li.com/?ct=1795684213435), Westlake University, Hangzhou, China.
+* [Zhang Tiantian Research Group](https://scholars.hkmu.edu.hk/en/persons/tiantian-zhang/?ct=1795684353506), Hong Kong Metropolitan University, Hong Kong, China.
+* [王政霞团队](https://cs.hainanu.edu.cn/info/1104/1866.htm?ct=1795700495125), Hainan University, China.
+* [Li Chen Research Group](https://chenli.group/?ct=1795700687372), Xi'an Jiaotong University, China
+* [Intelligent Biomedical Imaging Laboratory (IBIL)](http://ibil.com.cn/?ct=1795700800244), Harbin Institute of Technology Shenzhen Campus, China.
+* [Tian Lin Research Group](https://lintian-a.github.io/?ct=1795700937899), Hong Kong Baptist University, Hong Kong, China.
+* [Huang Zhi Research Group](https://www.zhihuang.ai/?ct=1795701177555), University of Pennsylvania, USA.
+* [洪申达团队](https://hsd1503.github.io/?ct=1795701288715), 北京大学 健康医疗大数据国家研究院, China.
+* [Advanced Biomedical Imaging Laboratory (ABI Lab)](https://www.bme.cuhk.edu.hk/yuan/index.html), The Chinese University of Hong Kong, Hong Kong, China.
+* [Hongwei Bran Li Research Group](https://hongweilibran.github.io/?ct=1795701552875), National University of Singapore, Singapore.
+* [Surgical & Intelligent Robot & Innovative Unmanned Systems Laboratory (SIRIUS Lab)](https://banyutong.github.io/sirius_lab_website/index.html), Shanghai Jiao Tong University, China.
+* [Jin Yueming Research Group](https://yuemingjin.github.io/), National University of Singapore, Singapore.
+* [Ni Haibo Research Group](https://haiboni.github.io/?ct=1795702789914), Medical School of Nanjing University, China.
+* [German Cancer Research Center (DKFZ)](https://www.dkfz.de/), Germany.
+* [Gao Riqiang](https://riqianggao.github.io/), Digital Technology and Innovation (DTI) at Siemens Healthineer.
+* [黄天荫](https://www.scm.tsinghua.edu.cn/info/1059/1178.htm), Tsinghua University, China.
+* [The Institute for Data and AI (IDAI)](https://www.birmingham.ac.uk/research/centres-institutes/data-and-ai), University of Birmingham, UK.
+
+
 
 ## AI or Medical Companies
 * [柏视医疗](https://www.pvmedtech.com/index.html)，广州，Guangzhou
