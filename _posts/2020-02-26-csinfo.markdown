@@ -3,7 +3,7 @@ layout:     post
 title:      "Information in Computer Science and AI "
 subtitle:   "计算机人工智能信息"
 date:       2020-02-26 15:00:00
-last_updated: 2026-11-17
+last_updated: 2026-11-27
 author:     "Jing"
 header-img: "img/post-bg.jpg"
 header-mask: 0.3
@@ -19,125 +19,205 @@ tags:
 This blog has collected some information about some companies, institutes and universities focusing on computer science and technology.
 
 ## Laboratories & Institutions
-   
-* [北京大学前沿计算研究中心](https://cfcs.pku.edu.cn/announcement/recruiting/236532.htm)， 北京，Beijing
-* [鹏程实验室](http://www.pcl.ac.cn/)， 深圳，Shenzhen
-* [深圳湾实验室](https://www.szbl.ac.cn/)， 深圳，Shenzhen
-* [中国西部海外博士后创新示范中心](http://pdc.xjtu.edu.cn/)， 西安，Xi'an
-* [上海人工智能实验室](https://www.shlab.org.cn/)，上海，Shanghai
-* [之江实验室](https://www.zhejianglab.com/)，杭州，Hangzhou    
-* [Litis (Laboratoire d'Informatique, du Traitement de l'Information et des Systèmes)](http://www.litislab.fr/), Rouen, France.
-* [LaTIM (laboratoire de traitement de l’information médicale)](https://latim.univ-brest.fr/), Brest, France.
-* [LIB(Biomedical Imaging Laboratory)](https://www.lib.upmc.fr/en/), Paris, France.
-* [Creatis(Centre de Recherche en Acquisition et Traitement de l'Image pour la Santé)](https://www.creatis.insa-lyon.fr/site7/en), Lyon, France.
-* [Heatmapping](http://www.heatmapping.org/), This webpage aims to regroup publications and software produced as part of a joint project at Fraunhofer HHI, TU Berlin and SUTD Singapore on developing new method to understand nonlinear predictions of state-of-the-art machine learning models. 
-* [Smart Medical Imaging](https://www.imagingcdt.com/), London, England.
-* [Visual Geometry Group](https://www.robots.ox.ac.uk/~vgg/), London, England.
-* [MIRACLE](http://miracle.ict.ac.cn/?page_id=2&lang=zh) The Medical Imaging, Robotics, Analytical Computing Laboratory & Engineering (MIRACLE) group, a part of the Key Laboratory of Intelligent Information Processing of the Chinese Academy of Sciences, was established in June 2018. 
-* [MUSIC](http://www.music-bme.net/),SHENZHEN UNIVERSITY HEALTH SCIENCE CENTER SCHOOL OF BIOMEDICAL ENGINEERING
-* [CBICA](https://www.med.upenn.edu/cbica/), Center for Biomedical Image Computing & Analytics, University of Pennsylvania, USA.
-* [DeepMind](https://deepmind.com/), London, United Kingdom.
-* [User Interface Research Group, IGARASHI Lab](https://www-ui.is.s.u-tokyo.ac.jp/en/), Tokyo, Japan.
-* [MIPAV](http://www.mipav.net/), Suzhou, China. Medical Image Processing， Analysis and Visualization, MIPAV. 苏州大学医学影响处理与分析实验室
-* [苏州医工所](https://sibet.cas.cn/), Suzhou, China.
-* [Key Laboratory of Molecular Imaging, Chinese Academy of Sciences](http://www.3dmed.net/), Beijing, China.中科院分子影像重点实验室    
-* [BMEC](https://institution.ustc.edu.cn/bmec/zh_CN/index/694366/list/index.htm), Hefei, China. 中科大医学影像中心
-* [BEIJING INSTITUTE OF BIG DATA RESEARCH](http://www.bibdr.org/), Beijing, China. 北京大数据研究院    
-* [Developing Brain Computing Lab](http://liwang.web.unc.edu/), North Carolina, USA. 
-* [MICS](http://www.mics.net.cn/Index/index.html), Medical Imaging Computing Seminar, 医学图像计算青年研讨会.
-* [Artificial Intelligence Doctoral Academy](http://www.i-aida.org/), European projects.
-* [Graph deep learning](https://graphdeeplearning.github.io/), National University of Singapore, Singapore.
-* [IDEA Lab](http://idea.bme.shanghaitech.edu.cn/), Shen Dinggang, Shanghai, China.
-* [Center for Image-guided Therapy and Interventions (CITI)](https://citi-imr.sjtu.edu.cn/index.html), Shanghai Jiao Tong University, China.
-* [Math+ML+X Lab](https://math-ml-x.github.io/), Beijing, China.
-* [AIM (Institute for Artificial Intelligence in Medicine)](https://aim.nuist.edu.cn/), Nanjing, China.
-* [BIG (Biomedical Imaging Labotory)](https://big.fst.um.edu.mo/), Macau, China.
-* [Artificial Intelligence and Biomedical Image Analysis Lab](https://www.yanglinlab.com/), Hangzhou, China. 杨林实验室-人工智能与生物医学影响实验室
-* [X-ray Systems Lab](https://caoguohua.github.io/index.html), ShanghaiTech University, China.
-* [Pattern Recognition Revisited Lab (PURRLab)](https://purrlab.github.io/), IT University of Copenhagen, Denmark.
-* [Yongchao Xu Research Group](https://sites.google.com/view/yongchaoxu/home), Wuhan University, China.
-* [SMART Lab](https://smartx.cse.ust.hk/), The Hong Kong University of Science and Technology, Hong Kong, China.
-* [Fan Zhang Research Group](https://zhangfanmark.github.io/), University of Electronic Science and Technology of China, China.
-* [Artificial Intelligence in Biomedical Imaging Lab (AIBIL)](https://aibil.med.upenn.edu/), University of Pennsylvania, USA.
-* [Digital Heart Lab](https://digitalheartlab.com/), National University of Singapore, Singapore.
-* [Institute of High Performance Computing (IHPC)](https://hzfu.github.io/), A*STAR, Singapore.
-* [Biomedical Data Representation and Learning Lab (HRLB Lab)](https://hrlblab.github.io/), Vanderbilt University, USA.
-* [Yong Liu Lab](https://github.com/YongLiuLab), Beijing University of Posts and Telecommunications, China.
-* [人类表型组研究院](https://hupi.fudan.edu.cn/d3/cb/c53324a775115/page.htm), Fudan University, China.
-* [增强现实智能医疗实验室](https://www.inavilab.com/teachers/xdq.html), Beijing Institute of Technology, China.
-* [Visual Intelligence Lab](https://vil-website-b.netlify.app/people/), Tianjin University, China.
-* [上海市多维度信息处理重点实验室](https://mip.ecnu.edu.cn/43/08/c2120a738056/page.htm), East China Normal University, China.
-* [计算感知实验室](https://csrc.xmu.edu.cn/), Xiamen University, China.
-* [Speech Processing and Machine Learning Lab](https://labspotlight.ntu.edu.tw/en/labs/cmta2d7du002ka9http80ay44), National Taiwan University.
-* [Xiang Li Research Group](https://xiangli-shaun.github.io/), Massachusetts General Hospital / Harvard Medical School, USA.
-* [Deep Imaging Analytics Lab (DIAL)](https://dial.rpi.edu/people/pingkun-yan), Rensselaer Polytechnic Institute, USA.
-* [UGA LLM Lab](https://llm.franklinresearch.uga.edu/members.html), University of Georgia, USA.
-* [Yizhe Zhang Research Group](https://yizhezhang.com/), Nanjing University of Science and Technology, China.
-* [Explainable AI Group](https://www.bifold.berlin/people/prof-dr-wojciech-samek.html), Fraunhofer Heinrich Hertz Institute, Germany.
-* [Trustworthy AI Lab](https://aiinstitute.hbs.edu/labs/trustworthy-ai-lab/), Harvard Business School, USA.
-* [Natural Language Processing Lab (FudanNLP)](https://github.com/fudannlp), Fudan University, China.
-* [Qi Dou Research Group](https://www.cse.cuhk.edu.hk/~qdou/homepage/team/), The Chinese University of Hong Kong, Hong Kong, China.
-* [Heudiasyc Laboratory (UMR CNRS 7253)](https://www.hds.utc.fr/), Université de Technologie de Compiègne / CNRS, France.
-* [Computer Science and Artificial Intelligence Laboratory (CSAIL)](https://www.csail.mit.edu/person/kaiming-he), Massachusetts Institute of Technology, USA.
-* [Zhifan Gao Research Group](https://zhifan-gao.github.io/), Sun Yat-sen University, China.
-* [YLab](https://ylab.top/), Harvard Medical School / Brigham and Women’s Hospital, USA.
-* [State Key Laboratory of CAD & CG](https://cshen.github.io/), Zhejiang University, China.
-* [Explainable AI Research Group](http://qszhang.com/), Shanghai Jiao Tong University, China.
-* [信号与图像处理研究所](https://isip.bit.edu.cn/), Beijing Institute of Technology, China.
-* [State Key Laboratory of Cognitive Neuroscience and Learning](https://brain.bnu.edu.cn/English/Faculty/CurrentFaculty/Szz/d868795bf21341afbcfdddbc4d2b0063.htm), Beijing Normal University, China.
-* [夏勇团队](https://teacher.nwpu.edu.cn/yongxia.html), Northwestern Polytechnical University, China.
-* [WIMMICS](https://www-sop.inria.fr/members/Freddy.Lecue/), Inria, France.
-* [医学超声关键技术国家地方联合工程实验室](https://bme.szu.edu.cn/info/1316/1751.htm), Shenzhen University, China.
-* [Trusted and Efficient AI Lab (TEA Lab)](https://tea.ece.ubc.ca/), University of British Columbia, Canada.
-* [智能计算与智能系统重点实验室](https://cs.sjtu.edu.cn/cse/en/PeopleDetail.aspx?id=429), Shanghai Jiao Tong University, China.
-* [Li Xiaomeng Research Group](https://xmengli.github.io/), The Hong Kong University of Science and Technology, Hong Kong, China.
-* [李昊阳团队](https://hy-li.com/?ct=1795684213435), Westlake University, Hangzhou, China.
-* [Zhang Tiantian Research Group](https://scholars.hkmu.edu.hk/en/persons/tiantian-zhang/?ct=1795684353506), Hong Kong Metropolitan University, Hong Kong, China.
-* [王政霞团队](https://cs.hainanu.edu.cn/info/1104/1866.htm?ct=1795700495125), Hainan University, China.
-* [Li Chen Research Group](https://chenli.group/?ct=1795700687372), Xi'an Jiaotong University, China
-* [Intelligent Biomedical Imaging Laboratory (IBIL)](http://ibil.com.cn/?ct=1795700800244), Harbin Institute of Technology Shenzhen Campus, China.
-* [Tian Lin Research Group](https://lintian-a.github.io/?ct=1795700937899), Hong Kong Baptist University, Hong Kong, China.
-* [Huang Zhi Research Group](https://www.zhihuang.ai/?ct=1795701177555), University of Pennsylvania, USA.
-* [洪申达团队](https://hsd1503.github.io/?ct=1795701288715), 北京大学 健康医疗大数据国家研究院, China.
-* [Advanced Biomedical Imaging Laboratory (ABI Lab)](https://www.bme.cuhk.edu.hk/yuan/index.html), The Chinese University of Hong Kong, Hong Kong, China.
-* [Hongwei Bran Li Research Group](https://hongweilibran.github.io/?ct=1795701552875), National University of Singapore, Singapore.
-* [Surgical & Intelligent Robot & Innovative Unmanned Systems Laboratory (SIRIUS Lab)](https://banyutong.github.io/sirius_lab_website/index.html), Shanghai Jiao Tong University, China.
-* [Jin Yueming Research Group](https://yuemingjin.github.io/), National University of Singapore, Singapore.
-* [Ni Haibo Research Group](https://haiboni.github.io/?ct=1795702789914), Medical School of Nanjing University, China.
-* [German Cancer Research Center (DKFZ)](https://www.dkfz.de/), Germany.
-* [Gao Riqiang](https://riqianggao.github.io/), Digital Technology and Innovation (DTI) at Siemens Healthineer.
-* [黄天荫](https://www.scm.tsinghua.edu.cn/info/1059/1178.htm), Tsinghua University, China.
-* [The Institute for Data and AI (IDAI)](https://www.birmingham.ac.uk/research/centres-institutes/data-and-ai), University of Birmingham, UK.
 
+##### Asia
 
+###### China
+
+*北京*
+
+* [北京大学前沿计算研究中心](https://cfcs.pku.edu.cn/announcement/recruiting/236532.htm) — 计算理论、量子计算、机器学习、智能交互
+* [MIRACLE](http://miracle.ict.ac.cn/?page_id=2&lang=zh)，中国科学院计算技术研究所 — 医学影像设备、医学影像分析、医疗机器人
+* [Key Laboratory of Molecular Imaging, Chinese Academy of Sciences](http://www.3dmed.net/).中科院分子影像重点实验室 — 分子影像、智能光学成像、影像组学、医学影像分析
+* [BEIJING INSTITUTE OF BIG DATA RESEARCH](http://www.bibdr.org/). 北京大数据研究院 — 大数据分析、智慧城市、医疗大数据、交通大数据、金融大数据
+* [Math+ML+X Lab](https://math-ml-x.github.io/). — 机器学习理论、应用数学、计算成像、视频帧插值
+* [Yong Liu Lab](https://github.com/YongLiuLab)，Beijing University of Posts and Telecommunications — 脑影像计算、功能 MRI、脑网络分析、脑影像组学
+* [增强现实智能医疗实验室](https://www.inavilab.com/teachers/xdq.html), Beijing Institute of Technology. — 增强现实手术导航、手术机器人、多模态医学成像、医学信息分析、医用传感
+* [信号与图像处理研究所](https://isip.bit.edu.cn/), Beijing Institute of Technology. — 信号处理、图像处理、计算机视觉、医学影像分析
+* [State Key Laboratory of Cognitive Neuroscience and Learning](https://brain.bnu.edu.cn/English/Faculty/CurrentFaculty/Szz/d868795bf21341afbcfdddbc4d2b0063.htm), Beijing Normal University. — 认知神经科学、脑影像分析、多模态 MRI 融合、神经影像标志物
+* [洪申达团队](https://hsd1503.github.io/?ct=1795701288715)，北京大学健康医疗大数据国家研究院 — 数字健康 AI、电子健康记录、生理信号分析、智能医疗设备
+* [黄天荫](https://www.scm.tsinghua.edu.cn/info/1059/1178.htm)，Tsinghua University — 视网膜疾病、眼部成像、眼科流行病学、转化眼科学
+
+*天津*
+
+* [Visual Intelligence Lab](https://vil-website-b.netlify.app/people/), Tianjin University. — 主动视觉感知、医学图像处理、视频理解、手语理解
+
+*上海*
+
+* [上海人工智能实验室](https://www.shlab.org.cn/) — 多模态基础模型、科学智能、具身智能、可信 AI、AI 计算系统
+* [IDEA Lab](http://idea.bme.shanghaitech.edu.cn/), Shen Dinggang. — 神经影像分析、肿瘤多模态影像、图像引导治疗、快速与低剂量成像
+* [Center for Image-guided Therapy and Interventions (CITI)](https://citi-imr.sjtu.edu.cn/index.html), Shanghai Jiao Tong University. — 图像引导介入、微创精准治疗、肿瘤介入、心脑血管介入
+* [X-ray Systems Lab](https://caoguohua.github.io/index.html), ShanghaiTech University. — X 射线成像、射线源与探测器、信号处理、图像重建
+* [人类表型组研究院](https://hupi.fudan.edu.cn/d3/cb/c53324a775115/page.htm), Fudan University. — 人类表型组学、多模态医学成像、血管影像表型、影像组学、智能诊断
+* [上海市多维度信息处理重点实验室](https://mip.ecnu.edu.cn/43/08/c2120a738056/page.htm), East China Normal University. — 多维信息感知、高光谱成像、信号与网络数据分析、计算机视觉、知识挖掘
+* [Natural Language Processing Lab (FudanNLP)](https://github.com/fudannlp), Fudan University. — 预训练语言模型、对话系统、多语言 NLP、大语言模型
+* [Explainable AI Research Group](http://qszhang.com/), Shanghai Jiao Tong University. — 神经网络可解释性、模型机理、符号化分析、鲁棒性分析
+* [智能计算与智能系统重点实验室](https://cs.sjtu.edu.cn/cse/en/PeopleDetail.aspx?id=429), Shanghai Jiao Tong University. — 形式化方法、多媒体计算与通信、信息检索与知识挖掘、仿脑计算、并行与分布式计算
+* [Surgical & Intelligent Robot & Innovative Unmanned Systems Laboratory (SIRIUS Lab)](https://banyutong.github.io/sirius_lab_website/index.html), Shanghai Jiao Tong University. — 手术机器人、具身智能、机器人感知、灵巧操作、手术基础模型
+
+*江苏*
+
+* [MIPAV](http://www.mipav.net/). Medical Image Processing， Analysis and Visualization, MIPAV. 苏州大学医学影响处理与分析实验室 — 医学图像处理、图像分割、眼科 OCT 成像、眼科 AI 辅助诊断
+* [苏州医工所](https://sibet.cas.cn/). — 医学影像设备、生物医学光学、医学检验、康复工程
+* [AIM (Institute for Artificial Intelligence in Medicine)](https://aim.nuist.edu.cn/). — 医学图像计算、医学图像分割、计算病理、疾病辅助诊断与预后
+* [Yizhe Zhang Research Group](https://yizhezhang.com/)，Nanjing University of Science and Technology — 计算机视觉、医学图像分割、半监督学习
+* [Ni Haibo Research Group](https://haiboni.github.io/?ct=1795702789914)，Nanjing University Medical School — 心脏数字孪生、心血管疾病建模、多尺度多物理场仿真、深度学习代理模型
+
+*浙江*
+
+* [之江实验室](https://www.zhejianglab.com/ — 智能计算、科学基础模型、天基计算、科学数据
+* [Artificial Intelligence and Biomedical Image Analysis Lab](https://www.yanglinlab.com/). 杨林实验室-人工智能与生物医学影响实验室 — 生物医学影像分析、数字病理、医疗大模型、计算机辅助诊断
+* [State Key Laboratory of CAD & CG](https://cshen.github.io/)，Zhejiang University（沈春华团队） — 基础模型、零样本推理、生成式 AI、自主机器人感知、AI for Science
+* [李昊阳团队](https://hy-li.com/?ct=1795684213435)，Westlake University — AI 虚拟器官、多模态空间生物学、三维组织建模、疾病演化预测
+
+*安徽*
+
+* [BMEC](https://institution.ustc.edu.cn/bmec/zh_CN/index/694366/list/index.htm). 中科大医学影像中心 — 磁共振系统、脑机接口、神经调控、分子影像、器官芯片
+
+*福建*
+
+* [计算感知实验室](https://csrc.xmu.edu.cn/), Xiamen University. — 计算医学成像、快速磁共振成像、图像重建、信号建模、医学影像 AI
+
+*湖北*
+
+* [Yongchao Xu Research Group](https://sites.google.com/view/yongchaoxu/home)，Wuhan University — 图像与视频分析的域泛化、特征匹配、三维重建、医学影像分析、AI 考古
+
+*广东*
+
+* [鹏程实验室](http://www.pcl.ac.cn/)， 深圳，Shenzhen — 宽带通信、新型网络、网络智能、算力网络
+* [深圳湾实验室](https://www.szbl.ac.cn/) — 肿瘤生物学、神经疾病、化学生物学、系统与物理生物学、生物医学工程
+* [MUSIC](http://www.music-bme.net/)，深圳大学医学部生物医学工程学院 — 医学超声成像、超声图像分割、超声图像合成
+* [Zhifan Gao Research Group](https://zhifan-gao.github.io/)，Sun Yat-sen University — 机器学习、计算机视觉、AI 辅助疾病诊断
+* [医学超声关键技术国家地方联合工程实验室](https://bme.szu.edu.cn/info/1316/1751.htm), Shenzhen University. — 医学超声成像、超声换能器、超声成像算法、多模态超声、彩超系统
+* [Intelligent Biomedical Imaging Laboratory (IBIL)](http://ibil.com.cn/?ct=1795700800244), Harbin Institute of Technology Shenzhen Campus. — 生物医学图像处理、计算机视觉、医学影像智能分析
+
+*海南*
+
+* [王政霞团队](https://cs.hainanu.edu.cn/info/1104/1866.htm?ct=1795700495125)，Hainan University — 生物医学图像分析、病理图像模态转换、光学图像超分辨率、机器学习、大数据挖掘
+
+*四川*
+
+* [Fan Zhang Research Group](https://zhangfanmark.github.io/)，University of Electronic Science and Technology of China — 医学影像分析、扩散 MRI、脑白质纤维追踪、神经外科规划
+
+*陕西*
+
+* [中国西部海外博士后创新示范中心](http://pdc.xjtu.edu.cn/) — 博士后国际交流、青年科研人才培养、创新创业
+* [夏勇团队](https://teacher.nwpu.edu.cn/yongxia.html)，Northwestern Polytechnical University — 医学影像智能计算、医学图像分割、计算病理
+* [Li Chen Research Group](https://chenli.group/?ct=1795700687372)，Xi’an Jiaotong University — 临床结构化数据分析、数字病理、病理语义标准化、生物医学知识图谱、临床数据深度学习
+
+*香港*
+
+* [SmartX Lab](https://smartx.cse.ust.hk/)，The Hong Kong University of Science and Technology — 生物医学基础模型、数字病理、计算机辅助手术、可信 AI、生物信息学
+* [Qi Dou Research Group](https://www.cse.cuhk.edu.hk/~qdou/homepage/team/)，The Chinese University of Hong Kong — 手术机器人、医学影像分析、手术视频分析、医疗 AI 智能体、医学扩展现实（XR）
+* [Li Xiaomeng Research Group](https://xmengli.github.io/)，The Hong Kong University of Science and Technology — 医学影像分析、可信机器学习、医学图像分割
+* [Zhang Tiantian Research Group](https://scholars.hkmu.edu.hk/en/persons/tiantian-zhang/?ct=1795684353506)，Hong Kong Metropolitan University — 医疗多模态大语言模型、医学影像分析、强化学习
+* [Tian Lin Research Group](https://lintian-a.github.io/?ct=1795700937899)，Hong Kong Baptist University — 医学空间智能、医学图像配准、解剖形变推断、数字孪生、空间推理
+* [Advanced Biomedical Imaging Laboratory (ABI Lab)](https://www.bme.cuhk.edu.hk/yuan/index.html), The Chinese University of Hong Kong — 光纤内窥显微成像、术中成像、图像引导活检、医学图像定量分析
+
+*澳门*
+
+* [BIG (Biomedical Imaging Labotory)](https://big.fst.um.edu.mo/). — 生物医学成像、核医学成像、PET/SPECT/CT
+
+*台湾*
+
+* [Speech Processing and Machine Learning Lab](https://labspotlight.ntu.edu.tw/en/labs/cmta2d7du002ka9http80ay44), National Taiwan University. — 语音处理、语音自监督学习、自动语音识别、自然语言处理
+
+*全国性学术活动*
+
+* [MICS](http://www.mics.net.cn/Index/index.html), Medical Imaging Computing Seminar, 医学图像计算青年研讨会. — 医学图像计算、医学影像分析、医疗人工智能
+
+###### Tokyo
+
+* [User Interface Research Group, IGARASHI Lab](https://www-ui.is.s.u-tokyo.ac.jp/en/). — 人机交互、用户界面、交互式计算机图形学
+
+###### Singapore
+
+* [Graph deep learning](https://graphdeeplearning.github.io/), National University of Singapore. — 图神经网络、图表征学习、图 Transformer、图学习基准
+* [Digital Heart Lab](https://digitalheartlab.com/), National University of Singapore. — 心脏数字孪生、多模态心血管数据、心血管磁共振、个体化预后预测
+* [Institute of High Performance Computing (IHPC)](https://hzfu.github.io/), A*STAR, Singapore. — 高性能计算、计算建模与仿真、医疗视觉语言模型、可信 AI
+* [Hongwei Bran Li Research Group](https://hongweilibran.github.io/?ct=1795701552875)，National University of Singapore — 医学影像分析、生成建模、不确定性量化、多模态表征学习、PET/MRI
+* [Jin Yueming Research Group](https://yuemingjin.github.io/)，National University of Singapore — 医学图像计算、手术机器人、医疗多模态学习、AI 智能体工作流、手术场景三维重建
+
+##### Europe
+
+###### Denmark
+
+* [Pattern Recognition Revisited Lab (PURRLab)](https://purrlab.github.io/), IT University of Copenhagen. — 可信机器学习、医学影像数据集、少标注学习、迁移学习、元研究
+
+###### Germany
+
+* [Heatmapping](http://www.heatmapping.org/) — 可解释 AI、逐层相关性传播（LRP）、归因热图
+* [Explainable AI Group](https://www.bifold.berlin/people/prof-dr-wojciech-samek.html), Fraunhofer Heinrich Hertz Institute. — 可解释机器学习、深度学习、模型压缩、计算机视觉、分布式学习
+* [German Cancer Research Center (DKFZ)](https://www.dkfz.de/). — 肿瘤生物学、癌症基因组学、癌症流行病学与预防、肿瘤免疫学、肿瘤影像与放疗
+
+###### France
+
+* [Litis (Laboratoire d'Informatique, du Traitement de l'Information et des Systèmes)](http://www.litislab.fr/). — 机器学习、多智能体系统、组合算法、生物医学信息处理、智能交通
+* [LaTIM (laboratoire de traitement de l’information médicale)](https://latim.univ-brest.fr/). — 多模态医学影像、肿瘤影像分析、图像引导治疗、放疗剂量学
+* [LIB(Biomedical Imaging Laboratory)](https://www.lib.upmc.fr/en/). — 生物医学影像、生物物理、定量影像标志物、医学信号与图像处理
+* [Creatis(Centre de Recherche en Acquisition et Traitement de l'Image pour la Santé)](https://www.creatis.insa-lyon.fr/site7/en). — MRI、超声成像、X 射线成像、光学成像、医学图像重建与分析
+* [Heudiasyc Laboratory (UMR CNRS 7253)](https://www.hds.utc.fr/)，Université de Technologie de Compiègne / CNRS — 知识与不确定性建模、系统可靠性、通信与优化、交互机器人
+* [WIMMICS](https://www-sop.inria.fr/members/Freddy.Lecue/)，Inria — 语义网、知识图谱、知识表示与推理、混合 AI
+
+###### UK
+
+* [Smart Medical Imaging](https://www.imagingcdt.com/). — AI 医学成像、智能成像探针、新兴成像技术、低成本成像
+* [Visual Geometry Group](https://www.robots.ox.ac.uk/~vgg/), University of Oxford. — 计算机视觉、视觉表征学习、三维重建、图像与视频理解、视觉语言学习
+* [DeepMind](https://deepmind.com/), London, United Kingdom. — 多模态基础模型、强化学习、具身智能、AI for Science、AI 安全
+* [The Institute for Data and AI (IDAI)](https://www.birmingham.ac.uk/research/centres-institutes/data-and-ai), University of Birmingham. — 数据科学与 AI 方法、数字治理、健康与环境、智能制造、数字文化
+
+###### European cooperation
+
+* [Artificial Intelligence Doctoral Academy](http://www.i-aida.org/), European projects. — AI 博士教育、跨校科研合作、开放课程
+
+##### North America
+
+###### Canada
+
+* [Trusted and Efficient AI Lab (TEA Lab)](https://tea.ece.ubc.ca/), University of British Columbia, Canada. — 可信机器学习、高效深度学习、联邦学习、医疗 AI
+
+###### USA
+
+* [CBICA](https://www.med.upenn.edu/cbica/), Center for Biomedical Image Computing & Analytics, University of Pennsylvania. — 生物医学图像计算、定量影像分析、影像表型、影像遗传学、精准医学
+* [Developing Brain Computing Lab](http://liwang.web.unc.edu/), North Carolina. — 婴幼儿脑 MRI、全生命周期脑影像、脑图像分割、医学影像分析工具
+* [Artificial Intelligence in Biomedical Imaging Lab (AIBIL)](https://aibil.med.upenn.edu/), University of Pennsylvania. — 医学影像机器学习、神经影像标志物、影像基因组学、半监督学习、精准诊断
+* [Biomedical Data Representation and Learning Lab (HRLB Lab)](https://hrlblab.github.io/), Vanderbilt University. — 医学计算机视觉、多模态表征学习、生成式 AI、医学影像基础模型、计算光学
+* [Xiang Li Research Group](https://xiangli-shaun.github.io/)，Massachusetts General Hospital / Harvard Medical School — 医学基础模型、生成式 AI、人机协同、医学信息学、反事实因果推断
+* [Deep Imaging Analytics Lab (DIAL)](https://dial.rpi.edu/people/pingkun-yan), Rensselaer Polytechnic Institute. — 医学图像计算、医学影像信息学、图像引导介入、医疗机器学习
+* [UGA LLM Lab](https://llm.franklinresearch.uga.edu/members.html), University of Georgia. — 大语言模型推理、模型记忆、多模态学习、高效模型适配、可信 AI
+* [Trustworthy AI Lab](https://aiinstitute.hbs.edu/labs/trustworthy-ai-lab/), Harvard Business School. — 人机协作、可解释 AI、算法公平性、模型鲁棒性、管理决策
+* [Computer Science and Artificial Intelligence Laboratory (CSAIL)](https://www.csail.mit.edu/person/kaiming-he), Massachusetts Institute of Technology. — 人工智能、计算理论、计算机系统、机器人、计算机视觉与图形学
+* [YLab](https://ylab.top/)，Harvard Medical School / Brigham and Women’s Hospital — 临床 AI 智能体、临床语言模型、电子健康记录、真实世界证据
+* [Huang Zhi Research Group](https://www.zhihuang.ai/?ct=1795701177555)，University of Pennsylvania — 计算病理、病理视觉语言模型、人机协作、精准医学、医疗 AI 智能体
+* [Gao Riqiang](https://riqianggao.github.io/)，Siemens Healthineers, Digital Technology and Innovation — 放疗计划、剂量预测、生成模型、强化学习
 
 ## AI or Medical Companies
-* [柏视医疗](https://www.pvmedtech.com/index.html)，广州，Guangzhou
-* [腾讯觅影](https://miying.qq.com/official/)，深圳，Shenzhen
-* [商汤](https://www.sensetime.com/cn)，北京，Beijing
-* [依图医疗](https://www.yitutech.com/cn)，上海，Shanghai
-* [九峰医疗](http://www.jfhealthcare.com/index.html)，北京，Beijing
-* [讯飞晓医](https://www.iflytek.com/health)，合肥，Hefei
-* [深睿医疗](http://www.deepwise.com/)，北京，Beijing
-* [视见科技](https://www.imsightmed.com/)，深圳，Shenzhen
-* [汇医慧影](https://www.huiyihuiying.com/)，北京，Beijing
-* [迈瑞医疗](https://www.mindray.com/cn/index.html)，深圳，Shenzhen
-* [医准智能](http://www.yizhun-ai.com/)，北京，Beijing
-* [联影医疗](https://www.united-imaging.com/cn/home/)，上海，Shanghai
-* [安德医智](https://www.biomind.cn/)， 北京，Beijing
-* [深透医疗](https://subtlemedical.com/zh-hans/)，上海，Shanghai
-* [云谷智药](https://www.westlakegenetech.com/)，杭州，Hangzhou
-* [晶泰科技](https://www.xtalpi.com/zh-hans/)，北京，上海，深圳
-* [百济神州](https://www.beigene.com.cn/)，多个城市，multi city
-* [维泰瑞隆](https://www.sironax.com.cn/zh-cn/)，北京，Beijing
-* [百图生科](https://www.biomap.com/)，北京，Beijing
-* [罗氏](https://careers.roche.com/cn/zh/)，上海，Shanghai
-* [医科达 Elekta](https://www.elekta.com/), Sweden
-* [瓦里安 Varian](https://www.varian.com/zh-hans), US
-* [景三科技](https://www.tenoke.com/#/en/)，南京，Nanjing
-* [Intuitive Surgical](https://www.intuitive.com/zh-tw), US
-* [左医科技](https://www.zuoshouyisheng.com/)，北京，Beijing
-* [德适生物 Diagens](https://www.diagens.com/?lang=en)，杭州，Hangzhou
+* [柏视医疗](https://www.pvmedtech.com/index.html)，广州，Guangzhou — 智能放疗、手术规划、医学影像 AI
+* [腾讯觅影](https://miying.qq.com/official/)，深圳，Shenzhen — 医学影像云、影像 AI 辅助诊断、远程会诊、医学影像科研平台
+* [商汤](https://www.sensetime.com/cn)，北京，Beijing — 多模态大模型、生成式 AI、计算机视觉、AI 算力
+* [依图医疗](https://www.yitutech.com/cn)，上海，Shanghai（2021 年并入深睿医疗） — 医学影像 AI、肺结节 CT 检测、肺癌辅助诊断、儿科智能诊断
+* [九峰医疗](http://www.jfhealthcare.com/index.html)，北京，Beijing — 基层医学影像、远程阅片、DR 胸片 AI、影像质控
+* [讯飞晓医](https://www.iflytek.com/health)，合肥，Hefei — 医疗大模型、AI 健康咨询、症状自查、报告解读、就医导航
+* [深睿医疗](http://www.deepwise.com/)，北京，Beijing — 医学影像 AI、辅助诊断、影像组学、影像科研平台
+* [视见科技](https://www.imsightmed.com/)，深圳，Shenzhen — 医学图像分析、深度学习、影像辅助诊疗、影像自动化处理平台
+* [汇医慧影](https://www.huiyihuiying.com/)，北京，Beijing — 医学影像 AI、辅助诊断、放射组学、智能影像数据平台
+* [迈瑞医疗](https://www.mindray.com/cn/index.html)，深圳，Shenzhen — 患者监护、生命支持、体外诊断、超声影像
+* [医准智能](http://www.yizhun-ai.com/)，北京，Beijing — 影像 AI 辅助诊断、肺结节分析、乳腺超声、影像设备智能化
+* [联影医疗](https://www.united-imaging.com/cn/home/)，上海，Shanghai — 磁共振成像、CT、分子影像、放疗设备、医学影像软件
+* [安德医智](https://www.biomind.cn/)， 北京，Beijing — 神经影像 AI、颅内肿瘤辅助诊断、脑小血管病分析、肺结节分析
+* [深透医疗](https://subtlemedical.com/zh-hans/)，上海，Shanghai — 医学影像增强、MRI 加速、PET 图像增强、CT 图像增强
+* [云谷智药](https://www.westlakegenetech.com/)，杭州，Hangzhou — AI 辅助基因治疗研发、罕见病疗法、肿瘤疗法
+* [晶泰科技](https://www.xtalpi.com/zh-hans/)，北京，上海，深圳 — AI 药物发现、计算化学、自动化实验、药物晶型、新材料研发
+* [百济神州](https://www.beigene.com.cn/)，多个城市，multi city — 肿瘤创新药、血液肿瘤、实体瘤、靶向治疗
+* [维泰瑞隆](https://www.sironax.com.cn/zh-cn/)，北京，Beijing — 退行性疾病、炎症性疾病、代谢疾病、创新药研发
+* [百图生科](https://www.biomap.com/)，北京，Beijing — 生命科学基础模型、AI 药物发现、生物医药研发平台
+* [罗氏](https://careers.roche.com/cn/zh/)，上海，Shanghai — 创新药、肿瘤学、体外诊断、伴随诊断
+* [医科达 Elekta](https://www.elekta.com/), Sweden — 精确放疗、磁共振引导放疗、伽马刀、近距离放疗、肿瘤信息化
+* [瓦里安 Varian](https://www.varian.com/zh-hans), US — 放射治疗、直线加速器、放射外科、质子治疗、放疗计划系统
+* [景三科技](https://www.tenoke.com/#/en/)，南京，Nanjing — 心脑血管影像、冠脉 CT 血管成像、血管斑块分析、血流动力学
+* [Intuitive Surgical](https://www.intuitive.com/zh-tw), US — 达芬奇手术机器人、微创手术、机器人支气管镜
+* [左医科技](https://www.zuoshouyisheng.com/)，北京，Beijing — 智能问诊、智慧医院、病历结构化、诊后管理、互联网医院
+* [德适生物 Diagens](https://www.diagens.com/?lang=en)，杭州，Hangzhou — 染色体核型分析、细胞遗传学、遗传生殖检测、医学影像基础模型
 
 
 ## CS, AI or Interdisciplinary colleges
