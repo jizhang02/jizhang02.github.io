@@ -165,6 +165,7 @@ This blog has collected some information about some companies, institutes and un
 * [Visual Geometry Group](https://www.robots.ox.ac.uk/~vgg/), University of Oxford. — 计算机视觉、视觉表征学习、三维重建、图像与视频理解、视觉语言学习
 * [DeepMind](https://deepmind.com/), London, United Kingdom. — 多模态基础模型、强化学习、具身智能、AI for Science、AI 安全
 * [The Institute for Data and AI (IDAI)](https://www.birmingham.ac.uk/research/centres-institutes/data-and-ai), University of Birmingham. — 数据科学与 AI 方法、数字治理、健康与环境、智能制造、数字文化
+* [UCL Hawkes Institute](https://www.ucl.ac.uk/hawkes-institute), multi-disciplinary research grouping at the intersection of UCL’s engineering and health activities that focuses on advancing healthcare technology.
 
 ###### European cooperation
 
@@ -190,6 +191,7 @@ This blog has collected some information about some companies, institutes and un
 * [YLab](https://ylab.top/)，Harvard Medical School / Brigham and Women’s Hospital — 临床 AI 智能体、临床语言模型、电子健康记录、真实世界证据
 * [Huang Zhi Research Group](https://www.zhihuang.ai/?ct=1795701177555)，University of Pennsylvania — 计算病理、病理视觉语言模型、人机协作、精准医学、医疗 AI 智能体
 * [Gao Riqiang](https://riqianggao.github.io/)，Siemens Healthineers, Digital Technology and Innovation — 放疗计划、剂量预测、生成模型、强化学习
+* [陈俊宇](https://junyuchen.me/), Johns Hopkins University School of Medicine, 可变形医学图像配准、图像分割、图像去噪与重建、核医学成像（PET/SPECT）
 
 ## AI or Medical Companies
 * [柏视医疗](https://www.pvmedtech.com/index.html)，广州，Guangzhou — 智能放疗、手术规划、医学影像 AI
@@ -218,6 +220,8 @@ This blog has collected some information about some companies, institutes and un
 * [Intuitive Surgical](https://www.intuitive.com/zh-tw), US — 达芬奇手术机器人、微创手术、机器人支气管镜
 * [左医科技](https://www.zuoshouyisheng.com/)，北京，Beijing — 智能问诊、智慧医院、病历结构化、诊后管理、互联网医院
 * [德适生物 Diagens](https://www.diagens.com/?lang=en)，杭州，Hangzhou — 染色体核型分析、细胞遗传学、遗传生殖检测、医学影像基础模型
+* [影动医疗](https://www.radynhealth.com/)，上海，Shanghai — 图像增强与重建
+*
 
 
 ## CS, AI or Interdisciplinary colleges
@@ -273,6 +277,7 @@ This blog has collected some information about some companies, institutes and un
 * [上海科技大学生物医学工程学院](https://bme.shanghaitech.edu.cn/)，上海，Shanghai
 * [东华大学生物与医学工程学院](https://cbm.dhu.edu.cn/)，上海，Shanghai
 * [东华大学计算机科学与技术学院](https://cst.dhu.edu.cn/)，上海，Shanghai
+* [华东师范大学医学磁共振与分子影像技术研究院](https://imrm.ecnu.edu.cn/), 上海，Shanghai. 
 * [复旦大学大数据学院](https://sds.fudan.edu.cn/main.htm)，上海，Shanghai
 * [上海交通大学人工智能学院](https://soai.sjtu.edu.cn/)，上海，Shanghai
 * [同济大学电子与信息工程学院](https://see.tongji.edu.cn/)，上海，Shanghai

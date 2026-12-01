@@ -4,7 +4,7 @@ Hi, I am Jing, coming from [Wuhai](https://en.wikipedia.org/wiki/Wuhai), [Inner 
 
 #### Work
 
-- Dec. 2025-，Paris, France
+- Dec. 2025- Nov. 2026，Paris, France
    + Place：[Sorbonne University](https://www.sorbonne-universite.fr/en)，[LIB](https://www.lib.upmc.fr/en/) lab, team iCV
    + Position：Post-doc
    + Head：[Nadjia Kachenoura](https://www.lib.upmc.fr/en/member-page/?pers_id=68)
