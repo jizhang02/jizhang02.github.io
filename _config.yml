@@ -17,7 +17,7 @@ highlighter: rouge
 permalink: pretty
 paginate: 10
 plugins: [jekyll-paginate]
-exclude: [Gemfile, Gemfile.lock, README.md, README.zh.md, vendor, metrics]
+exclude: [Gemfile, Gemfile.lock, README.md, README.zh.md, vendor, metrics, photography]
 markdown: kramdown
 kramdown:
   input: GFM

@@ -5,6 +5,7 @@ npm-debug.log
 */.DS_Store
 */*/.DS_Store
 *.sh
+!photography/_script/*.sh
 .bundle/
 .jekyll-cache/
 .jekyll-metadata

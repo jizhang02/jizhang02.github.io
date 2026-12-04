@@ -18,6 +18,7 @@
 ├── img/              # 图片
 ├── fonts/            # 字体
 ├── metrics/          # Cloudflare Worker 与 D1 迁移文件
+├── photography/      # 摄影站源码，由 Render 独立构建
 ├── index.html        # 首页
 ├── _config.yml       # Jekyll 配置
 ├── Gemfile           # Ruby 依赖

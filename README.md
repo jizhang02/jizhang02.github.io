@@ -18,6 +18,7 @@ This is my personal blog on medical imaging, artificial intelligence, and resear
 ├── img/              # Images
 ├── fonts/            # Fonts
 ├── metrics/          # Cloudflare Worker and D1 migrations
+├── photography/      # Photo Stream source, built separately on Render
 ├── index.html        # Home page
 ├── _config.yml       # Jekyll configuration
 ├── Gemfile           # Ruby dependencies
