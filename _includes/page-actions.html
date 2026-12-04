@@ -1,0 +1,22 @@
+{% assign share_url = page.url | replace: '/index.html', '/' | absolute_url %}
+{% assign share_title = page.title | default: site.title | url_encode | replace: '+', '%20' %}
+<div class="page-actions" data-article-metrics="{{ page.url | relative_url | escape }}"{% if include.show_views %} data-count-read{% endif %}>
+    {% if include.show_views %}
+    <span class="page-read-count"><i class="far fa-eye" aria-hidden="true"></i> <span data-post-views>—</span> reads</span>
+    {% endif %}
+    <button class="page-like" type="button" aria-pressed="false" aria-label="Like" disabled>
+        <span class="far fa-heart" aria-hidden="true"></span>
+        <span data-post-likes aria-hidden="true">—</span>
+    </button>
+    <details class="share-options">
+        <summary><i class="fas fa-share-alt" aria-hidden="true"></i> Share</summary>
+        <ul class="share-destinations">
+            <li><a data-share-channel="x" href="https://twitter.com/intent/tweet?url={{ share_url | url_encode }}&amp;text={{ page.title | url_encode }}" target="_blank" rel="noopener noreferrer">Share on X</a></li>
+            <li><a class="page-share" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a></li>
+            <li><button type="button" data-copy-link="{{ share_url | escape }}" hidden>Copy link</button></li>
+            <li><a data-share-channel="email" href="mailto:?subject={{ share_title }}&amp;body={{ share_url | url_encode | replace: '+', '%20' }}">Share by email</a></li>
+        </ul>
+    </details>
+    <span class="share-status" role="status"></span>
+    <span class="metrics-status" role="status" hidden></span>
+</div>

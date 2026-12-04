@@ -1,5 +1,8 @@
 /* Opt-in layout for the living research notebook. */
 .research-notes-page .container { width: calc(100% - 64px); max-width: 1320px; }
+@media (min-width: 992px) {
+  .research-notes-page .site-content.container { max-width: 1840px; }
+}
 .research-notes-page .post-heading { max-width: 1000px; }
 .research-notes-page .post-updated { display: block; margin-top: 8px; }
 .research-notes-page .research-notes-content { padding-top: 36px; padding-bottom: 36px; }

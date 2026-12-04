@@ -5,3 +5,10 @@ npm-debug.log
 */.DS_Store
 */*/.DS_Store
 *.sh
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/bundle/
+__pycache__/
+.wrangler/

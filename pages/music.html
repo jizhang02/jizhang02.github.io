@@ -1,0 +1,17 @@
+---
+layout: page
+title: "Music"
+permalink: /music/
+description: "Music heals the world and soul"
+header-img: "img/music-bg.jpg"
+---
+
+
+
+<!-- English Version -->
+<div class="en post-container">
+    {% capture about_en %}{% include music/list.md %}{% endcapture %}
+    {{ about_en | markdownify }}
+</div>
+
+{% include page-actions.html %}

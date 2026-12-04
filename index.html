@@ -1,39 +1,49 @@
 ---
 layout: page
 description: "顺其自然，随遇而安"
+post_index: true
 ---
 
-{% for post in paginator.posts %}
-<div class="post-preview">
-    <a href="{{ post.url | prepend: site.baseurl }}">
-        <h2 class="post-title">
-            {{ post.title }}
-        </h2>
-        {% if post.subtitle %}
-        <h3 class="post-subtitle">
-            {{ post.subtitle }}
-        </h3>
-        {% endif %}
-    </a>
-    <p class="post-meta">
-        Posted on {{ post.date | date: "%B %-d, %Y" }}{% if post.last_updated %}, updated on {{ post.last_updated | date: "%B %-d, %Y" }}{% endif %}
-    </p>
-</div>
-<hr>
-{% endfor %}
-
-<!-- Pager -->
-{% if paginator.total_pages > 1 %}
-<ul class="pager">
-    {% if paginator.previous_page %}
-    <li class="previous">
-        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&larr; Newer Posts</a>
-    </li>
+<section class="post-index" aria-label="Blog posts">
+    {% if paginator.page == 1 or paginator.page == nil %}
+    {% assign posts = site.posts %}
+    {% else %}
+    {% assign posts = paginator.posts %}
     {% endif %}
-    {% if paginator.next_page %}
-    <li class="next">
-        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Older Posts &rarr;</a>
-    </li>
+    <div class="post-toolbar" hidden>
+        <div class="view-options" role="group" aria-label="Post layout">
+            <button type="button" data-layout="list" aria-pressed="true"><i class="fas fa-list" aria-hidden="true"></i> List</button>
+            <button type="button" data-layout="grid" aria-pressed="false"><i class="fas fa-th-large" aria-hidden="true"></i> Grid</button>
+        </div>
+        <label class="post-sort">Sort by
+            <select>
+                <option value="updated">Last updated</option>
+                <option value="views">Most read</option>
+            </select>
+        </label>
+    </div>
+    <p class="post-index-status" role="status" hidden></p>
+    <div class="post-collection" data-layout="list">
+        {% for post in posts %}
+        {% assign updated_at = post.last_updated | default: post.date %}
+        {% assign post_path = post.url | relative_url %}
+        <article class="post-preview" data-post="{{ post_path | escape }}" data-updated="{{ updated_at | date: '%s' }}">
+            <a href="{{ post_path }}">
+                <h2 class="post-title">{{ post.title | escape }}</h2>
+                {% if post.subtitle %}<p class="post-subtitle">{{ post.subtitle | escape }}</p>{% endif %}
+            </a>
+            <p class="post-meta">
+                {% if post.last_updated %}Updated{% else %}Published{% endif %}
+                <time datetime="{{ updated_at | date: '%Y-%m-%d' }}">{{ updated_at | date: "%B %-d, %Y" }}</time>
+                <span class="post-card-metrics">
+                    <span><i class="far fa-eye" aria-hidden="true"></i> <span data-post-views>—</span> reads</span>
+                    <span><i class="far fa-heart" aria-hidden="true"></i> <span data-post-likes>—</span> likes</span>
+                </span>
+            </p>
+        </article>
+        {% endfor %}
+    </div>
+    {% if paginator.page > 1 %}
+    <p><a href="{{ '/' | relative_url }}">View all posts</a></p>
     {% endif %}
-</ul>
-{% endif %}
+</section>

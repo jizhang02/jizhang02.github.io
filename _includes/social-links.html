@@ -1,0 +1,21 @@
+{% if site.RSS %}
+{% assign feed_url = '/feed.xml' | relative_url %}
+{% include social-link.html href=feed_url label='RSS' icon='fas fa-rss' %}
+{% endif %}
+{% if include.show_researchgate and site.researchgate_username %}
+{% assign researchgate_url = site.researchgate_username | prepend: 'https://www.researchgate.net/profile/' %}
+{% include social-link.html href=researchgate_url label='ResearchGate' icon='fab fa-researchgate' %}
+{% endif %}
+{% if site.github_username %}
+{% assign github_url = site.github_username | prepend: 'https://github.com/' %}
+{% include social-link.html href=github_url label='GitHub' icon='fab fa-github' %}
+{% endif %}
+{% if site.linkedin_username %}
+{% assign linkedin_url = site.linkedin_username | prepend: 'https://www.linkedin.com/in/' %}
+{% include social-link.html href=linkedin_url label='LinkedIn' icon='fab fa-linkedin' %}
+{% endif %}
+{% if site.googlescholar_username %}
+{% assign scholar_url = site.googlescholar_username | prepend: 'https://scholar.google.com/' %}
+{% include social-link.html href=scholar_url label='Google Scholar' icon='fas fa-graduation-cap' %}
+{% endif %}
+{% include social-link.html href='https://myfoto.onrender.com/' label='Photography' icon='fas fa-camera' %}

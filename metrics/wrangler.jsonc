@@ -1,0 +1,15 @@
+{
+	"name": "jing-blog-metrics",
+	"main": "worker.js",
+	"compatibility_date": "2026-12-04",
+	"vars": {
+		"SITE_ORIGIN": "https://jizhang02.github.io"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "jing-blog-metrics",
+			"database_id": "29e5ee24-2a93-42f8-bd6b-899f302a9f0c"
+		}
+	]
+}

@@ -1,143 +1,45 @@
-# Site settings
 title: Jing's Blog
-SEOTitle: Jing's Blog
 header-img: img/home-bg.jpg
 email: jing.zhang92@qq.com
 description: "这是我的个人网页。"
-keyword: "Medical Image Analysis, Deep Learning"
-url: "https://jizhang02.github.io/"              # your host, for absolute URL
-baseurl: ""                             # for example, '/blog' if your blog hosted on 'host/blog'
+url: "https://jizhang02.github.io"
+baseurl: ""
+metrics_api_url: "https://jing-blog-metrics.jizhang02-blog.workers.dev"
+chrome-tab-theme-color: "#000000"
 
-
-
-# SNS settings
 RSS: false
-weibo_username:     jizhang02
-zhihu_username:     zhangjingnm
-github_username:    jizhang02
-researchgate_username:    Jing-Zhang-516
-facebook_username:
-twitter_username:   
-linkedin_username:  zhangjingcn
-googlescholar_username:  citations?user=n3UtbT0AAAAJ&hl=en
+github_username: jizhang02
+researchgate_username: Jing-Zhang-516
+linkedin_username: zhangjingcn
+googlescholar_username: citations?user=n3UtbT0AAAAJ&hl=en
 
-
-
-# Build settings
-# from 2016, 'pygments' is unsupported on GitHub Pages. Use 'rouge' for highlighting instead.
 highlighter: rouge
 permalink: pretty
 paginate: 10
-exclude: ["less","node_modules","Gruntfile.js","package.json","README.md","README.zh.md"]
-anchorjs: true                          # if you want to customize anchor. check out line:181 of `post.html`
-
-
-
-# Gems
-# from PR#40, to support local preview for Jekyll 3.0
-gems: [jekyll-paginate]
-
-
-
-# Markdown settings
-# replace redcarpet to kramdown,
-# although redcarpet can auto highlight code, the lack of header-id make the catalog impossible, so I switch to kramdown
-# document: http://jekyllrb.com/docs/configuration/#kramdown
+plugins: [jekyll-paginate]
+exclude: [Gemfile, Gemfile.lock, README.md, README.zh.md, vendor, metrics]
 markdown: kramdown
 kramdown:
-  input: GFM                            # use Github Flavored Markdown !important
+  input: GFM
 
-
-
-# Disqus settings
-disqus_username: Jing
-
-# Netease setttings
-netease_comment: false
-
-
-
-# Analytics settings
-# Baidu Analytics 
-# ba_track_id: [your track id]
-
-# Google Analytics
-#ga_track_id: 'UA-49627206-1'            # Format: UA-xxxxxx-xx
-#ga_domain: huangxuan.me
-
-
-
-# Sidebar settings
-sidebar: true                           # whether or not using Sidebar.
+sidebar: true
 sidebar-about-description: "科研之路，道阻且长"
-sidebar-avatar: /img/avatar-jing.jpg      # use absolute URL, seeing it's used in both `/` and `/about/`
+sidebar-avatar: /img/avatar-jing.jpg
+featured-tags: true
+featured-condition-size: 1
 
-
-
-# Featured Tags
-featured-tags: true                     # whether or not using Feature-Tags
-featured-condition-size: 1              # A tag will be featured if the size of it is more than this condition value
-
-
-
-# Progressive Web Apps
-chrome-tab-theme-color: "#000000"
-service-worker: true
-
-
-
-# Friends
-
-
-
-# Friends
-friends: [
-    {
-    #     title: "Su",
-    #     href: "http://su.gallery/"
-    # },{
-    #    title: "哔哩哔哩",
-    #    href: "https://www.bilibili.com/"
-    # },{
-    #   title: "李子柒",
-    #  href: "https://www.weibo.com/mianyangdanshen?is_hot=1"
-    # },{
-    #   title: "阿木爷爷",
-    #  href: "https://www.ixigua.com/home/54200533861/"
-    # },{
-    #    title: "LaTIM",
-    #    href: "https://latim.univ-brest.fr/"
-    #},{
-    #    title: "LITIS",
-    #    href: "https://www.litislab.fr/"
-    #},{
-    #    title: "NWAFU",
-    #    href: "https://en.nwsuaf.edu.cn/"
-    #},{
-        title: "Chinese Text",
-        href: "https://ctext.org/zhs"
-    },{
-        title: "Chinese Poem",
-        href: "https://awesome-poetry.top/huajianji/"
-    },{
-        title: "Chinese Color",
-        href: "https://colors.ichuantong.cn/"
-    },{
-        title: "Chinese Food",
-        href: "https://howtocook.aiursoft.com/"
-    },{
-        title: "Chinese Encyclopedia",
-        href: "https://www.zgbk.com/"
-    },{
-        title: "Chinese Historical Figures",
-        href: "https://inindex.com/biog"
-    # },{
-    #    title: "DHong Say",
-    #    href: "http://dhong.co"
-    # },{
-    #    title: "尹峰以为",
-    #    href: "http://ingf.github.io/"
-    }
-  ]
+friends:
+  - title: Chinese Text
+    href: https://ctext.org/zhs
+  - title: Chinese Poem
+    href: https://awesome-poetry.top/huajianji/
+  - title: Chinese Color
+    href: https://colors.ichuantong.cn/
+  - title: Chinese Food
+    href: https://howtocook.aiursoft.com/
+  - title: Chinese Encyclopedia
+    href: https://www.zgbk.com/
+  - title: Chinese Historical Figures
+    href: https://inindex.com/biog
 
 theme: jekyll-theme-architect

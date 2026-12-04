@@ -1,0 +1,43 @@
+---
+title: Tags
+permalink: /tags/
+layout: default
+description: Work and Food make me happy
+header-img: "img/tag-bg.jpg"
+---
+{% include page-header.html heading_id="tag-heading" %}
+<div class="container site-content tags-content">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <div id="tag_cloud" class="tags">
+                {% for tag in site.tags %}
+                <a href="#{{ tag[0] | uri_escape }}" title="{{ tag[0] | escape }}" data-count="{{ tag[1].size }}">{{ tag[0] | escape }}</a>
+                {% endfor %}
+            </div>
+
+            {% for tag in site.tags %}
+            <div class="one-tag-list">
+                <span class="fas fa-tag listing-seperator" id="{{ tag[0] | escape }}">
+                    <span class="tag-text">{{ tag[0] | escape }}</span>
+                </span>
+                {% for post in tag[1] %}
+                 <div class="post-preview">
+                    <a href="{{ post.url | relative_url }}">
+                        <h2 class="post-title">
+                            {{ post.title }}
+                        </h2>
+                        {% if post.subtitle %}
+                        <h3 class="post-subtitle">
+                            {{ post.subtitle }}
+                        </h3>
+                        {% endif %}
+                    </a>
+                </div>
+                <hr>
+                {% endfor %}
+            </div>
+            {% endfor %}
+
+        </div>
+    </div>
+</div>

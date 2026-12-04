@@ -1,0 +1,12 @@
+<header class="intro-header" style="background-image: url('{{ page.header-img | default: site.header-img | relative_url }}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading"{% if include.heading_id %} id="{{ include.heading_id | escape }}"{% endif %}>
+                    <h1>{% if include.title %}{{ include.title }}{% elsif page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</h1>
+                    <span class="subheading">{{ page.description }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>

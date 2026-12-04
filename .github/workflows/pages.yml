@@ -28,6 +28,8 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Check generated site
+        run: python3 .github/scripts/check_site.py _site
       - uses: actions/upload-pages-artifact@v3
       - name: Deploy
         id: deployment

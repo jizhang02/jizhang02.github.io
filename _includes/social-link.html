@@ -1,0 +1,8 @@
+<li>
+    <a href="{{ include.href | escape }}" aria-label="{{ include.label }}" {% unless include.label == 'RSS' %}target="_blank" rel="noopener noreferrer"{% endunless %}>
+        <span class="fa-stack fa-lg" aria-hidden="true">
+            <i class="fas fa-circle fa-stack-2x{% if include.label == 'ResearchGate' %} researchgate-icon{% endif %}"></i>
+            <i class="{{ include.icon }} fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
