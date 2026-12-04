@@ -1,13 +1,13 @@
 {% assign share_url = page.url | replace: '/index.html', '/' | absolute_url %}
 {% assign share_title = page.title | default: site.title | url_encode | replace: '+', '%20' %}
-<div class="page-actions" data-article-metrics="{{ page.url | relative_url | escape }}"{% if include.show_views %} data-count-read{% endif %}>
-    {% if include.show_views %}
+<div class="page-actions"{% if include.show_metrics %} data-article-metrics="{{ page.url | relative_url | escape }}"{% endif %}>
+    {% if include.show_metrics %}
     <span class="page-read-count"><i class="far fa-eye" aria-hidden="true"></i> <span data-post-views>—</span> reads</span>
-    {% endif %}
     <button class="page-like" type="button" aria-pressed="false" aria-label="Like" disabled>
         <span class="far fa-heart" aria-hidden="true"></span>
         <span data-post-likes aria-hidden="true">—</span>
     </button>
+    {% endif %}
     <details class="share-options">
         <summary><i class="fas fa-share-alt" aria-hidden="true"></i> Share</summary>
         <ul class="share-destinations">
@@ -18,5 +18,7 @@
         </ul>
     </details>
     <span class="share-status" role="status"></span>
+    {% if include.show_metrics %}
     <span class="metrics-status" role="status" hidden></span>
+    {% endif %}
 </div>

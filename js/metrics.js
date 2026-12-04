@@ -16,23 +16,15 @@
         return response.json();
     }
 
-    function renderCounts(element, stats) {
-        const reads = element.querySelector("[data-post-views]");
-        if (reads) {
-            reads.textContent = number.format(stats.views);
-        }
-        element.querySelector("[data-post-likes]").textContent = number.format(stats.likes);
-    }
-
     async function initIndex(index) {
         const collection = index.querySelector(".post-collection");
         const cards = [...collection.children];
         const toolbar = index.querySelector(".post-toolbar");
         const layoutButtons = [...toolbar.querySelectorAll("[data-layout]")];
-        const sort = toolbar.querySelector("select");
+        const sort = toolbar.querySelector(".post-sort");
         const mostRead = sort.querySelector('[value="views"]');
         const status = index.querySelector(".post-index-status");
-        let metrics = new Map();
+        let views = new Map();
         const paths = new Map(cards.map((card) => [card, articlePath(card.dataset.post)]));
 
         function setLayout(layout) {
@@ -45,8 +37,8 @@
         function sortCards() {
             const compareDate = (first, second) => Number(second.dataset.updated) - Number(first.dataset.updated);
             cards.sort((first, second) => {
-                const byViews = sort.value === "views"
-                    ? (metrics.get(paths.get(second))?.views ?? 0) - (metrics.get(paths.get(first))?.views ?? 0)
+                const byViews = mostRead.checked && !mostRead.disabled
+                    ? (views.get(paths.get(second)) ?? 0) - (views.get(paths.get(first)) ?? 0)
                     : 0;
                 return byViews || compareDate(first, second);
             });
@@ -54,9 +46,11 @@
         }
 
         try {
-            setLayout(localStorage.getItem("jing-blog:post-layout") === "grid" ? "grid" : "list");
+            if (localStorage.getItem("jing-blog:post-layout") === "list") {
+                setLayout("list");
+            }
         } catch {
-            setLayout("list");
+            // The grid remains visible when storage is disabled.
         }
         for (const button of layoutButtons) {
             button.addEventListener("click", () => {
@@ -69,7 +63,6 @@
             });
         }
 
-        mostRead.disabled = true;
         sortCards();
         sort.addEventListener("change", sortCards);
         toolbar.hidden = false;
@@ -84,11 +77,11 @@
 
         try {
             const data = await request("/stats");
-            metrics = new Map(data.articles.map((article) => [article.path, article]));
-            for (const card of cards) {
-                renderCounts(card, metrics.get(paths.get(card)) ?? { views: 0, likes: 0 });
-            }
+            views = new Map(data.articles.map((article) => [article.path, article.views]));
             mostRead.disabled = false;
+            if (mostRead.checked) {
+                sortCards();
+            }
         } catch {
             showUnavailable();
         }
@@ -97,6 +90,8 @@
     async function initArticle(element) {
         const button = element.querySelector(".page-like");
         const icon = button.querySelector(".fa-heart");
+        const reads = element.querySelector("[data-post-views]");
+        const likes = element.querySelector("[data-post-likes]");
         const status = element.querySelector(".metrics-status");
         let liked = false;
         const path = articlePath(element.dataset.articleMetrics);
@@ -107,7 +102,8 @@
         }
 
         function render(stats) {
-            renderCounts(element, stats);
+            reads.textContent = number.format(stats.views);
+            likes.textContent = number.format(stats.likes);
             liked = stats.liked;
             button.setAttribute("aria-pressed", String(liked));
             button.setAttribute("aria-label", `Like, ${number.format(stats.likes)} likes`);
@@ -125,7 +121,7 @@
             const key = "jing-blog:visitor";
             visitor = localStorage.getItem(key) || crypto.randomUUID();
             localStorage.setItem(key, visitor);
-            render(await request("/article", "POST", { path, visitor, read: element.hasAttribute("data-count-read") }));
+            render(await request("/article", "POST", { path, visitor, read: true }));
         } catch {
             showStatus("Engagement statistics are unavailable.");
             return;

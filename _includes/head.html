@@ -25,7 +25,7 @@
     {% endif %}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <script defer src="{{ '/js/hux-blog.js' | relative_url }}"></script>
-    {% if page.post_index or page.layout == 'post' or page.title == 'About' or page.title == 'Music' %}
+    {% if page.post_index or page.layout == 'post' %}
     <script defer src="{{ '/js/metrics.js' | relative_url }}" data-metrics-endpoint="{{ site.metrics_api_url | escape }}"></script>
     {% endif %}
 </head>

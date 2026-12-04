@@ -12,18 +12,16 @@ post_index: true
     {% endif %}
     <div class="post-toolbar" hidden>
         <div class="view-options" role="group" aria-label="Post layout">
-            <button type="button" data-layout="list" aria-pressed="true"><i class="fas fa-list" aria-hidden="true"></i> List</button>
-            <button type="button" data-layout="grid" aria-pressed="false"><i class="fas fa-th-large" aria-hidden="true"></i> Grid</button>
+            <button type="button" data-layout="list" aria-pressed="false"><i class="fas fa-list" aria-hidden="true"></i> List</button>
+            <button type="button" data-layout="grid" aria-pressed="true"><i class="fas fa-th-large" aria-hidden="true"></i> Grid</button>
         </div>
-        <label class="post-sort">Sort by
-            <select>
-                <option value="updated">Last updated</option>
-                <option value="views">Most read</option>
-            </select>
-        </label>
+        <div class="post-sort" role="group" aria-label="Post order">
+            <label><input type="radio" name="post-order" value="updated" checked> Last updated</label>
+            <label><input type="radio" name="post-order" value="views" disabled> Most read</label>
+        </div>
     </div>
     <p class="post-index-status" role="status" hidden></p>
-    <div class="post-collection" data-layout="list">
+    <div class="post-collection" data-layout="grid">
         {% for post in posts %}
         {% assign updated_at = post.last_updated | default: post.date %}
         {% assign post_path = post.url | relative_url %}
@@ -35,10 +33,6 @@ post_index: true
             <p class="post-meta">
                 {% if post.last_updated %}Updated{% else %}Published{% endif %}
                 <time datetime="{{ updated_at | date: '%Y-%m-%d' }}">{{ updated_at | date: "%B %-d, %Y" }}</time>
-                <span class="post-card-metrics">
-                    <span><i class="far fa-eye" aria-hidden="true"></i> <span data-post-views>—</span> reads</span>
-                    <span><i class="far fa-heart" aria-hidden="true"></i> <span data-post-likes>—</span> likes</span>
-                </span>
             </p>
         </article>
         {% endfor %}

@@ -37,6 +37,8 @@
 }
 .sidebar-container .short-about img {
   width: 80%;
+  max-width: 240px;
+  height: auto;
   display: block;
   border-radius: 5px;
   margin-bottom: 20px;
@@ -1077,8 +1079,7 @@ img::-moz-selection {
 
 .page-actions,
 .post-toolbar,
-.view-options,
-.post-card-metrics {
+.view-options {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
@@ -1104,7 +1105,6 @@ img::-moz-selection {
 }
 
 .view-options button,
-.post-sort select,
 .page-like,
 .share-options summary {
   background: #fff;
@@ -1191,7 +1191,7 @@ img::-moz-selection {
 }
 
 .page-actions :is(a, button, summary):focus-visible,
-.post-toolbar :is(button, select):focus-visible {
+.post-toolbar :is(button, input):focus-visible {
   outline: 2px solid #087e8b;
   outline-offset: 3px;
 }
@@ -1206,9 +1206,24 @@ img::-moz-selection {
 }
 
 .post-sort {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  margin: 0;
+}
+
+.post-sort label {
   align-items: center;
-  display: inline-flex;
-  gap: 8px;
+  cursor: pointer;
+  display: flex;
+  font-weight: normal;
+  gap: 6px;
+  margin: 0;
+  min-height: 44px;
+}
+
+.post-sort input {
+  accent-color: #245366;
   margin: 0;
 }
 
@@ -1237,11 +1252,6 @@ img::-moz-selection {
   flex-wrap: wrap;
   gap: 6px;
   margin-bottom: 0;
-}
-
-.post-card-metrics {
-  column-gap: 12px;
-  font-size: .9em;
 }
 
 .post-collection[data-layout="grid"] {
